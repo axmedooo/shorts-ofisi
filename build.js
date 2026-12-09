@@ -15,3 +15,4 @@ h = h.replace(re, (m, a, b) => a + seed + b);
 fs.writeFileSync(page, h);
 new Function(h.match(/<script>\n([\s\S]*?)<\/script>/)[1]); // sözdizimi kontrolü
 console.log('Gömülen günler:', days.map(d => d.date).join(', '));
+require('./build-en.js');

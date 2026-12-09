@@ -1,5 +1,5 @@
 // Builds the English GitHub Pages copy (docs/index.html) from the Turkish index.html.
-// Shorts content (titles, scripts, tags) stays Turkish: the channel publishes in Turkish.
+// Day content is shown in English from each day's "en" block (the channel itself publishes in Turkish).
 const fs=require('fs'),path=require('path');
 const src=path.join(__dirname,'index.html'),out=path.join(__dirname,'docs','index.html');
 let h=fs.readFileSync(src,'utf8');
@@ -12,8 +12,11 @@ const R=[
 ["d.formulas.forEach(f=>ul.append(el('li','',f)))","((d.en&&d.en.formulas)||d.formulas).forEach(f=>ul.append(el('li','',f)))"],
 ["(fc.notes||[]).forEach(n=>ul.append(el('li','',n)))","(EN(d,'factCheck')[s.id]||fc.notes||[]).forEach(n=>ul.append(el('li','',n)))"],
 ["if(d.planNote)o.append(el('p','k',d.planNote))","if(d.planNote)o.append(el('p','k',(d.en&&d.en.planNote)||d.planNote))"],
-["const c=el('div','card');c.append(el('p','k','Short '+(i+1)),el('h3','',s.title));","const c=el('div','card');c.append(el('p','k','Short '+(i+1)),el('h3','',s.title));if(EN(d,'titles')[s.id])c.append(el('p','k','EN: '+EN(d,'titles')[s.id]));"],
-["const fmt=","const EN=(d,k)=>(d&&d.en&&d.en[k])||{};const fmt="],
+["const c=el('div','card');c.append(el('p','k','Short '+(i+1)),el('h3','',s.title));","const c=el('div','card');c.append(el('p','k','Short '+(i+1)),el('h3','',s.title));"],
+["const fmt=","const EN=(d,k)=>(d&&d.en&&d.en[k])||{};const LOC=d=>{if(!d||!d.en)return d;const e=d.en,o=JSON.parse(JSON.stringify(d));if(e.agents)o.agents=Object.assign({},o.agents,e.agents);if(e.formulas)o.formulas=e.formulas;if(e.planNote)o.planNote=e.planNote;(o.trends||[]).forEach((t,i)=>{if((e.trendTitles||[])[i])t.title=e.trendTitles[i];if((e.trendWhy||[])[i])t.why=e.trendWhy[i]});(o.skills||[]).forEach((s,i)=>{if((e.skillsWhat||[])[i])s.what=e.skillsWhat[i]});(o.shorts||[]).forEach(s=>{const x=(e.shorts||{})[s.id]||{};Object.assign(s,x);if(!x.title&&(e.titles||{})[s.id])s.title=e.titles[s.id];if((e.factCheck||{})[s.id]&&s.factCheck)s.factCheck=Object.assign({},s.factCheck,{notes:e.factCheck[s.id]})});(o.plan||[]).forEach(p=>{if((e.pinned||{})[p.shortId])p.pinnedComment=e.pinned[p.shortId]});return o};const fmt="],
+["days.set(d.date,{data:d,src:'gömülü'})","days.set(d.date,{data:LOC(d),src:'gömülü'})"],
+["if(!j)throw{code:'biçim'};v.data=j;cur=j;","if(!j)throw{code:'biçim'};v.data=LOC(j);cur=v.data;"],
+["days.set(j.date,{data:j,src:'yerel'})","days.set(j.date,{data:LOC(j),src:'yerel'})"],
 ['<html lang="tr">','<html lang="en">'],
 [/<meta name="claude:search"[^>]*>/,'<meta name="description" content="A 3D AI office for a Turkish history YouTube Shorts channel: eight AI workers research trends and prepare original Shorts packages every day.">'],
 ['Ofis kuruluyor…','Setting up the office…'],
@@ -46,7 +49,7 @@ const R=[
 ["'YouTube etiketleri (Studio → Etiketler kutusu)'","'YouTube tags (Studio → Tags box)'"],["'Etiketleri kopyala'","'Copy tags'"],
 ["'YouTube Studio\\'yu aç'","'Open YouTube Studio'"],["'Yayınlamadan önce bilgileri kontrol et; yayın butonuna sen bas.'","'Check the facts before publishing; you press the publish button.'"],
 ["const l=el('a','','Docs panosu');l.href=DOC_URL;","const l=el('a','','GitHub repository');l.href='https://github.com/axmedooo/shorts-ofisi';"],
-["f.append('Tüm günlerin tam arşivi: ',l)","f.append('Shorts content is in Turkish (Turkish channel). Source and full archive: ',l)"],
+["f.append('Tüm günlerin tam arşivi: ',l)","f.append('English translation of the Turkish channel packages. Source and full archive: ',l)"],
 ["'Google Drive bağlı değil: claude.ai Ayarlar → Bağlayıcılar\\'dan ekle.'","'Google Drive is not connected.'"],
 ["'Google Drive bağlantısını Ayarlar → Bağlayıcılar\\'dan yenile.'","'Reconnect Google Drive.'"],
 ["'Drive okumaya izin verilmedi. Yenile\\'ye basıp izin ver.'","'Drive access was not allowed. Press Refresh to allow it.'"],

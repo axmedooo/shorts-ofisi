@@ -339,9 +339,9 @@
       "Palace secrets spark curiosity"
     ],
     "titles": {
-      "kazan": "Why did the Janissaries overturn their cauldrons when they rebelled?",
+      "kazan": "Why did the Janissaries overturn cauldrons when they rebelled?",
       "lale": "Why is it called the 'Tulip Era'?",
-      "kanuni": "Why is Suleiman the Magnificent called 'Kanuni' (the Lawgiver)?"
+      "kanuni": "Why is Suleiman called 'Kanuni' (the Lawgiver)?"
     },
     "factCheck": {
       "kazan": [
@@ -360,6 +360,158 @@
         "The law codes were prepared together with the jurists of the time; do not say 'he wrote them himself' (the script does not)."
       ]
     },
-    "planNote": "Times are Turkey time (20:00 in Baku). Keep the time fixed in the first week; then adjust based on Studio analytics."
+    "planNote": "Times are Turkey time (20:00 in Baku). Keep the time fixed in the first week; then adjust based on Studio analytics.",
+    "shorts": {
+      "kazan": {
+        "title": "Why did the Janissaries overturn cauldrons when they rebelled?",
+        "hook": "The Ottomans' most feared soldiers didn't use swords to rebel... they used a soup cauldron.",
+        "script": [
+          "The Ottomans' most feared soldiers didn't use swords to rebel... they used a soup cauldron.",
+          "In the Janissary corps, the cauldron was no ordinary kitchen tool. It was the corps' sacred symbol.",
+          "Even the ranks came from the kitchen: the commander was called 'çorbacı' (soup-maker), some officers 'aşçıbaşı' (head cook).",
+          "Eating the food the Sultan sent meant loyalty to him.",
+          "But when they refused the food and turned the cauldron upside down, the message was clear: 'We are no longer your soldiers.'",
+          "This was called 'raising the cauldron', and it shook the thrones of many sultans.",
+          "Which saying we still use today do you think comes from this? Write it in the comments."
+        ],
+        "onScreen": [
+          "NOT A SWORD… A CAULDRON",
+          "Cauldron = the corps' symbol",
+          "Commander = \"Soup-maker\"",
+          "Food = Loyalty",
+          "Cauldron upside down = REVOLT",
+          "\"Raising the cauldron\"",
+          "Your guess? Comment 👇"
+        ],
+        "music": "Slow, tense drums and ney flute; a hit at the moment of revolt (sfx: metal cauldron falling)",
+        "thumbnailText": "CAULDRON = REVOLT?",
+        "description": "Why did the Janissaries overturn cauldrons when they rebelled? The story behind why the corps' most important symbol was a soup cauldron.\n\nDo you know which saying we use today comes from this? Write it in the comments.",
+        "hashtags": [
+          "#shorts",
+          "#history",
+          "#ottoman",
+          "#janissary",
+          "#explore"
+        ],
+        "tags": [
+          "janissary",
+          "janissaries",
+          "raising the cauldron",
+          "janissary revolt",
+          "ottoman history",
+          "ottoman",
+          "history",
+          "interesting facts",
+          "history shorts",
+          "did you know",
+          "ottoman army",
+          "origin of idioms"
+        ]
+      },
+      "lale": {
+        "title": "Why is it called the 'Tulip Era'?",
+        "hook": "An Ottoman period was named after a flower. But the people who lived through it never heard that name.",
+        "script": [
+          "An Ottoman period was named after a flower. But the people who lived through it never heard that name.",
+          "Between 1718 and 1730: the time of Ahmed III and Grand Vizier Nevşehirli Damat İbrahim Pasha.",
+          "Gardens, pavilions and evening festivities in Istanbul... and tulips everywhere.",
+          "Tulips were so valuable that new varieties were bred and given names.",
+          "So where does the name 'Tulip Era' come from? It spread about two hundred years later, in the early 20th century.",
+          "So the people of that time never called their own age the 'Tulip Era'.",
+          "What do you think our age will be called in the future?"
+        ],
+        "onScreen": [
+          "They never heard this name",
+          "1718–1730",
+          "Gardens, pavilions… TULIPS",
+          "New tulip varieties",
+          "The name came 200 years later",
+          "They didn't call it that",
+          "What will our age be called?"
+        ],
+        "music": "Soft oud and kanun, nostalgic; the music thins out on the last line",
+        "thumbnailText": "WHO NAMED IT?",
+        "description": "Why is it called the 'Tulip Era'? The interesting part: the people who lived through it never used the name.\n\nWhat do you think our age will be called in the future? Write it in the comments.",
+        "hashtags": [
+          "#shorts",
+          "#history",
+          "#ottoman",
+          "#tulipera",
+          "#explore"
+        ],
+        "tags": [
+          "tulip era",
+          "tulip",
+          "Ahmed III",
+          "damat ibrahim pasha",
+          "ottoman history",
+          "ottoman",
+          "history",
+          "interesting facts",
+          "history shorts",
+          "did you know",
+          "18th century",
+          "istanbul history"
+        ]
+      },
+      "kanuni": {
+        "title": "Why is Suleiman called 'Kanuni' (the Lawgiver)?",
+        "hook": "Europe called him 'the Magnificent'. But his own people gave him a completely different name.",
+        "script": [
+          "Europe called him 'the Magnificent'. But his own people gave him a completely different name.",
+          "Suleiman stayed on the throne for 46 years, the longest reign in Ottoman history.",
+          "He was famous for his campaigns, but his real legacy was not on the battlefield.",
+          "In his time, law codes were organised: from taxes and land to criminal law and how the state ran.",
+          "The aim was to rule a vast empire under a single order.",
+          "That is why his people named him not for his sword but for his laws: Kanuni, the Lawgiver.",
+          "Which is the greater title for a leader: the Magnificent or the Lawgiver?"
+        ],
+        "onScreen": [
+          "MAGNIFICENT?",
+          "46 years on the throne",
+          "Real legacy: not war",
+          "Law codes",
+          "One order, huge empire",
+          "The people's name: LAWGIVER",
+          "Which one?"
+        ],
+        "music": "Epic but simple: broad strings, no rhythmic military-band accent (avoids exaggeration)",
+        "thumbnailText": "MAGNIFICENT or LAWGIVER?",
+        "description": "Why is Suleiman called 'Kanuni' (the Lawgiver)? The sultan Europe called 'the Magnificent' was remembered by his people with a very different name.\n\nWhich do you think is the greater title? Write it in the comments.",
+        "hashtags": [
+          "#shorts",
+          "#history",
+          "#ottoman",
+          "#suleiman",
+          "#explore"
+        ],
+        "tags": [
+          "suleiman the magnificent",
+          "kanuni",
+          "suleiman the lawgiver",
+          "ottoman sultans",
+          "ottoman history",
+          "ottoman",
+          "history",
+          "interesting facts",
+          "history shorts",
+          "did you know",
+          "law code",
+          "sultan"
+        ]
+      }
+    },
+    "trendTitles": [
+      "Why was the cannon of Mehmed the Conqueror's era screwed together?",
+      "The Ottomans' 5 Biggest Betrayals",
+      "Why is the Turkish bow curved backwards?",
+      "Tonyukuk the Wise",
+      "Why was sign language spoken in the Ottoman palace?"
+    ],
+    "pinned": {
+      "kazan": "Which saying we use today do you think comes from the Janissaries? I'll pin the best answer 👇",
+      "kanuni": "Magnificent or Lawgiver? Which would you choose? 👇",
+      "lale": "What will our age be called in the future? Suggest a name 👇"
+    }
   }
 }

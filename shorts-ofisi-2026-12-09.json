@@ -1,0 +1,317 @@
+{
+  "date": "2026-12-09",
+  "niche": "Tarih merakı: 'X neden Y?' Shorts (Türkçe, yüzsüz, AI görselli)",
+  "generatedAt": "2026-12-09T17:00:00Z",
+  "agents": {
+    "trend": "Bugün Türkçe tarih Shorts'larında en hızlı büyüyenler 'neden' sorusuyla açılan, tek bir nesne ya da olayı 40-75 saniyede çözen videolar. 113 aboneli bir kanal 'Fatih devrinin topu neden vidalıydı?' ile 478 bine ulaşmış: küçük kanal + net soru = algoritma şansı.",
+    "script": "3 senaryo yazıldı. Hepsi ilk 2 saniyede soruyu sorar, 3. saniyede beklenmedik bir ipucu verir, cevabı sona yakın açar.",
+    "prompts": "Her Short için 5 sahnelik 9:16 video promptu ve 1 thumbnail promptu hazır. Stil: sinematik, yağlı boya dokulu Osmanlı minyatürü ile gerçekçi ışık karışımı.",
+    "package": "Başlıklar 'neden' kalıbında ve 60 karakterin altında. Her Short için YouTube Etiketler kutusuna yapıştırılacak 12 etiket ve açıklamanın sonuna 5 hashtag (#shorts ve #keşfet dahil) hazır.",
+    "skills": "Ofisi güçlendirecek 4 skill buldum. Video indirme/kesme skill'lerini telif riski yüzünden eledim. Hiçbirini kendim kurmam; kurmadan önce kaynağını incele.",
+    "check": "3 senaryo kontrol edildi; büyük hata yok. Kazan senaryosunda tek ifade yumuşatılmalı (notlara bak).",
+    "edit": "Her senaryo satırına 2-5 kelimelik ekran yazısı ve müzik havası yazıldı; görüntü her 3-4 saniyede değişmeli.",
+    "plan": "3 Short'u art arda 3 akşama yaydım; yeni kanal için her gün aynı saatte yayın alışkanlık yaratır."
+  },
+  "trends": [
+    {
+      "videoId": "tGV1q_8DvOQ",
+      "title": "Fatih devrinin topu neden vidalıydı?",
+      "channel": "Tasvir-i Mâzi",
+      "subs": 113,
+      "views": 477870,
+      "vph": 3794,
+      "why": "Somut nesne + 'neden' sorusu; küçük kanalda bile patladı"
+    },
+    {
+      "videoId": "EU6IRqG-FsE",
+      "title": "Türk yayı neden ters kıvrıktır?",
+      "channel": "Tasvir-i Mâzi",
+      "subs": 290,
+      "views": 56868,
+      "vph": 2298,
+      "why": "Aynı kanal, aynı formül tekrar çalışıyor: formül kanıtlanmış"
+    },
+    {
+      "videoId": "TQziGuwzwQU",
+      "title": "Osmanlı'nın En Büyük 5 İhaneti",
+      "channel": "Geçmişoloji",
+      "subs": 555,
+      "views": 175802,
+      "vph": 2401,
+      "why": "Liste + harita animasyonu; 330 yorum: tartışma yaratıyor"
+    },
+    {
+      "videoId": "15LSuvKy4js",
+      "title": "Osmanlı Sarayında Neden İşaret Dili Konuşuluyordu?",
+      "channel": "MEVZUMUZ TARİH",
+      "subs": 48,
+      "views": 14666,
+      "vph": 564,
+      "why": "48 abone, 14 bin izlenme: saray sırları merak uyandırıyor"
+    },
+    {
+      "videoId": "ARskz-smzU4",
+      "title": "Türkleri Yok Olmaktan Kurtaran Yaşlı Vezir: Bilge Tonyukuk",
+      "channel": "Geçmişoloji",
+      "subs": 474,
+      "views": 97205,
+      "vph": 1001,
+      "why": "Tek kahraman hikâyesi, duygusal başlık"
+    }
+  ],
+  "formulas": [
+    "Başlık = '[Tanıdık şey] neden [beklenmedik özellik]?'",
+    "0-2 sn: soruyu ekranda yaz + sesle sor",
+    "Cevabı 2/3'e sakla, sonda 'devamı yorumlarda' sorusu bırak",
+    "40-75 sn ideal; 1 konu, 1 nesne"
+  ],
+  "shorts": [
+    {
+      "id": "kazan",
+      "title": "Yeniçeriler isyan ederken neden kazan devirirdi?",
+      "hook": "Osmanlı'nın en korkulan askerleri, isyan etmek için kılıç değil... çorba kazanı kullanırdı.",
+      "script": [
+        "Osmanlı'nın en korkulan askerleri, isyan etmek için kılıç değil... çorba kazanı kullanırdı.",
+        "Yeniçeri Ocağı'nda kazan sıradan bir mutfak eşyası değildi. Ocağın kutsal simgesiydi.",
+        "Rütbeler bile mutfaktan gelirdi: Komutana 'çorbacı', subaylara 'aşçıbaşı' denirdi.",
+        "Padişahın gönderdiği yemeği yemek, ona bağlılık demekti.",
+        "Ama yemeği reddedip kazanı ters çevirdiklerinde mesaj açıktı: 'Artık senin askerin değiliz.'",
+        "Buna 'kazan kaldırmak' dendi ve birçok padişahın tahtını sarstı.",
+        "Sence bugün hâlâ kullandığımız hangi deyim buradan geliyor? Yoruma yaz."
+      ],
+      "videoPrompts": [
+        "Vertical 9:16 cinematic shot, Ottoman Janissary barracks courtyard at dusk, rows of soldiers in tall white börk hats standing around huge copper cauldrons, steam rising, warm torchlight, dramatic low angle, film grain",
+        "Vertical 9:16 close-up of an ornate copper cauldron with engraved patterns, firelight reflecting on metal, slow push-in, shallow depth of field",
+        "Vertical 9:16 Ottoman palace kitchen, cooks carrying trays of pilaf in procession toward soldiers, 18th century, painterly realism",
+        "Vertical 9:16 dramatic moment: Janissaries kicking over a giant copper cauldron, pilaf spilling on stone ground, crowd shouting, slow motion, dust in torchlight",
+        "Vertical 9:16 Topkapı-style palace gate at night, sultan silhouette at a window looking down at an angry crowd with overturned cauldrons, ominous mood"
+      ],
+      "thumbnailPrompt": "Vertical 9:16 thumbnail, a single overturned copper cauldron in the center with spilled rice, angry Janissary in white börk hat behind it, dark red background glow, high contrast, empty space at top for text",
+      "thumbnailText": "KAZAN = İSYAN?",
+      "description": "Yeniçeriler isyan ederken neden kazan devirirdi? Ocağın en önemli simgesinin bir çorba kazanı olmasının ardındaki hikâye.\n\nSen bugün kullandığımız hangi deyimin buradan geldiğini biliyor musun? Yoruma yaz.",
+      "hashtags": [
+        "#shorts",
+        "#tarih",
+        "#osmanlı",
+        "#yeniçeri",
+        "#keşfet"
+      ],
+      "basedOn": "tGV1q_8DvOQ",
+      "tags": [
+        "yeniçeri",
+        "yeniçeriler",
+        "kazan kaldırmak",
+        "yeniçeri isyanı",
+        "osmanlı tarihi",
+        "osmanlı",
+        "tarih",
+        "ilginç bilgiler",
+        "tarih shorts",
+        "bunları biliyor muydun",
+        "osmanlı ordusu",
+        "deyimlerin kökeni"
+      ],
+      "factCheck": {
+        "status": "ok",
+        "notes": [
+          "Yeniçeri ortalarında komutanın unvanının \"çorbacı\" olması doğru.",
+          "\"Kazan kaldırmak\" deyiminin isyan anlamı yaygın kaynaklarda geçiyor.",
+          "\"Aşçıbaşı\" bir rütbe olarak geçiyor; ama her ortada aynı adla olmayabilir. Seslendirmede \"subaylara\" yerine \"bazı subaylara\" demek daha güvenli."
+        ]
+      },
+      "music": "Düşük tempolu, gerilimli davul ve ney; isyan anında vurgu (sfx: metal kazan düşüşü)",
+      "onScreen": [
+        "KILIÇ DEĞİL… KAZAN",
+        "Kazan = Ocağın simgesi",
+        "Komutan = \"Çorbacı\"",
+        "Yemek = Bağlılık",
+        "Kazan ters = İSYAN",
+        "\"Kazan kaldırmak\"",
+        "Sence? Yoruma yaz 👇"
+      ]
+    },
+    {
+      "id": "lale",
+      "title": "Lale Devri'ne neden 'Lale Devri' denir?",
+      "hook": "Osmanlı'da bir döneme bir çiçeğin adı verildi. Ama o dönemi yaşayanlar bu ismi hiç duymadı.",
+      "script": [
+        "Osmanlı'da bir döneme bir çiçeğin adı verildi. Ama o dönemi yaşayanlar bu ismi hiç duymadı.",
+        "1718 ile 1730 arası, III. Ahmed ve Sadrazam Nevşehirli Damat İbrahim Paşa dönemi.",
+        "İstanbul'da bahçeler, köşkler, gece eğlenceleri... ve her yerde lale.",
+        "Lale o kadar değerliydi ki yeni lale çeşitleri yetiştirilir, isimler verilirdi.",
+        "Peki 'Lale Devri' adı nereden geliyor? Bu isim yaklaşık iki yüz yıl sonra, 20. yüzyılın başında yaygınlaştı.",
+        "Yani o dönemi yaşayanlar, kendi çağlarına 'Lale Devri' demedi.",
+        "Sence bizim çağımıza gelecekte hangi isim verilecek?"
+      ],
+      "videoPrompts": [
+        "Vertical 9:16 aerial shot of an 18th century Istanbul garden by the Bosphorus, endless rows of red and yellow tulips, soft morning light, cinematic",
+        "Vertical 9:16 Ottoman garden party at night, lanterns, tortoises carrying candles walking among tulip beds, musicians, dreamy painterly style",
+        "Vertical 9:16 macro shot of a single slender almond-shaped Ottoman tulip, dew drops, dark background, slow rotation",
+        "Vertical 9:16 old historian writing in a book by candlelight in early 1900s Istanbul, the words fading in on the page, nostalgic sepia tone",
+        "Vertical 9:16 time-lapse of tulip petals falling and turning into modern city lights, smooth transition, cinematic"
+      ],
+      "thumbnailPrompt": "Vertical 9:16 thumbnail, one giant red Ottoman tulip glowing in the center, dark navy background, gold Ottoman pattern frame, mysterious mood, space at top for text",
+      "thumbnailText": "BU İSMİ KİM KOYDU?",
+      "description": "Lale Devri'ne neden 'Lale Devri' denir? İşin ilginç yanı, o dönemi yaşayanlar bu ismi hiç kullanmadı.\n\nSence bizim çağımıza gelecekte hangi isim verilecek? Yoruma yaz.",
+      "hashtags": [
+        "#shorts",
+        "#tarih",
+        "#osmanlı",
+        "#laledevri",
+        "#keşfet"
+      ],
+      "basedOn": "15LSuvKy4js",
+      "tags": [
+        "lale devri",
+        "lale",
+        "III. Ahmed",
+        "damat ibrahim paşa",
+        "osmanlı tarihi",
+        "osmanlı",
+        "tarih",
+        "ilginç bilgiler",
+        "tarih shorts",
+        "bunları biliyor muydun",
+        "18. yüzyıl",
+        "istanbul tarihi"
+      ],
+      "factCheck": {
+        "status": "ok",
+        "notes": [
+          "1718-1730 aralığı (Pasarofça'dan Patrona Halil İsyanı'na) doğru.",
+          "\"Lale Devri\" adının 20. yüzyıl başında, özellikle Ahmed Refik'in 1913 tarihli kitabıyla yaygınlaştığı kabul ediliyor.",
+          "Mumlu kaplumbağa sahnesi bir rivayettir; yalnızca görselde, seslendirmede yok. Böyle kalsın."
+        ]
+      },
+      "music": "Yumuşak ud ve kanun, nostaljik; son satırda müzik incelir",
+      "onScreen": [
+        "Bu ismi hiç duymadılar",
+        "1718–1730",
+        "Bahçeler, köşkler… LALE",
+        "Yeni lale çeşitleri",
+        "İsim 200 yıl sonra geldi",
+        "Onlar böyle demedi",
+        "Bizim çağın adı ne olacak?"
+      ]
+    },
+    {
+      "id": "kanuni",
+      "title": "Kanuni Sultan Süleyman'a neden 'Kanuni' denir?",
+      "hook": "Avrupa ona 'Muhteşem' dedi. Ama kendi halkı ona bambaşka bir isim verdi.",
+      "script": [
+        "Avrupa ona 'Muhteşem' dedi. Ama kendi halkı ona bambaşka bir isim verdi.",
+        "Süleyman, 46 yıl tahtta kaldı. Osmanlı'nın en uzun saltanatı.",
+        "Seferleriyle ünlüydü, ama asıl mirası savaş meydanında değildi.",
+        "Döneminde kanunnameler düzenlendi: vergiden toprağa, ceza hukukundan devlet işleyişine kadar.",
+        "Amaç, geniş bir imparatorluğu tek bir düzenle yönetmekti.",
+        "İşte bu yüzden halk ona kılıcıyla değil, kanunlarıyla seslendi: Kanuni.",
+        "Sence bir lider için hangisi daha büyük unvan: Muhteşem mi, Kanuni mi?"
+      ],
+      "videoPrompts": [
+        "Vertical 9:16 cinematic portrait of a 16th century Ottoman sultan in a white turban and fur-lined kaftan, European painting style turning into Ottoman miniature style, regal lighting",
+        "Vertical 9:16 vast Ottoman army marching across a plain at sunrise, banners, epic wide shot, dust and golden light",
+        "Vertical 9:16 close-up of an Ottoman scholar writing laws in calligraphy on parchment with a reed pen, ink glistening, candlelight",
+        "Vertical 9:16 animated map of the Ottoman Empire in the 16th century expanding across three continents, parchment texture",
+        "Vertical 9:16 crowd in an Ottoman market square looking up at a reading of a decree, sultan's tughra glowing in the sky, inspiring mood"
+      ],
+      "thumbnailPrompt": "Vertical 9:16 thumbnail, split image: left a European-style golden crown, right an Ottoman law book with tughra, sultan face in the middle, high contrast gold and deep green, space at top for text",
+      "thumbnailText": "MUHTEŞEM mi KANUNİ mi?",
+      "description": "Kanuni Sultan Süleyman'a neden 'Kanuni' denir? Avrupa'nın 'Muhteşem' dediği padişahı halkı bambaşka bir isimle andı.\n\nSence hangisi daha büyük unvan? Yoruma yaz.",
+      "hashtags": [
+        "#shorts",
+        "#tarih",
+        "#osmanlı",
+        "#kanuni",
+        "#keşfet"
+      ],
+      "basedOn": "ARskz-smzU4",
+      "tags": [
+        "kanuni sultan süleyman",
+        "kanuni",
+        "muhteşem süleyman",
+        "osmanlı padişahları",
+        "osmanlı tarihi",
+        "osmanlı",
+        "tarih",
+        "ilginç bilgiler",
+        "tarih shorts",
+        "bunları biliyor muydun",
+        "kanunname",
+        "padişah"
+      ],
+      "factCheck": {
+        "status": "ok",
+        "notes": [
+          "46 yıllık saltanat (1520-1566) Osmanlı'nın en uzunu: doğru.",
+          "Avrupa'da \"Muhteşem\" (the Magnificent) lakabı doğru.",
+          "Kanunname çalışmaları dönemin hukukçularıyla birlikte yürütüldü; \"kendisi yazdı\" deme, senaryo zaten böyle demiyor."
+        ]
+      },
+      "music": "Epik ama sade: geniş yaylılar, ritmik mehter vurgusu yok (abartıyı önler)",
+      "onScreen": [
+        "MUHTEŞEM mi?",
+        "46 yıl tahtta",
+        "Asıl miras: savaş değil",
+        "Kanunnameler",
+        "Tek düzen, dev imparatorluk",
+        "Halkın verdiği isim: KANUNİ",
+        "Sence hangisi?"
+      ]
+    }
+  ],
+  "skills": [
+    {
+      "name": "higgsfield-youtube-thumbnail",
+      "source": "higgsfield-ai/skills",
+      "installs": "171K",
+      "what": "Higgsfield ile YouTube thumbnail üretimi; Higgsfield hesabın zaten bağlı.",
+      "cmd": "npx skills add higgsfield-ai/skills@higgsfield-youtube-thumbnail -g -y",
+      "url": "https://skills.sh/higgsfield-ai/skills/higgsfield-youtube-thumbnail"
+    },
+    {
+      "name": "short-form-video",
+      "source": "iart-ai/tiktok-video-skills",
+      "installs": "9.8K",
+      "what": "Kısa dikey video kurgusu ve tempo kuralları.",
+      "cmd": "npx skills add iart-ai/tiktok-video-skills@short-form-video -g -y",
+      "url": "https://skills.sh/iart-ai/tiktok-video-skills/short-form-video"
+    },
+    {
+      "name": "short-form-video-script",
+      "source": "social-media-skills/skills",
+      "installs": "4.4K",
+      "what": "Kısa video senaryosu ve hook kalıpları; Senarist'e destek.",
+      "cmd": "npx skills add social-media-skills/skills@short-form-video-script -g -y",
+      "url": "https://skills.sh/social-media-skills/skills/short-form-video-script"
+    },
+    {
+      "name": "youtube-shorts",
+      "source": "social-media-skills/skills",
+      "installs": "3K",
+      "what": "YouTube Shorts'a özel paketleme ve format önerileri.",
+      "cmd": "npx skills add social-media-skills/skills@youtube-shorts -g -y",
+      "url": "https://skills.sh/social-media-skills/skills/youtube-shorts"
+    }
+  ],
+  "plan": [
+    {
+      "shortId": "kazan",
+      "date": "2026-12-10",
+      "time": "19:00",
+      "pinnedComment": "Sence bugün kullandığımız hangi deyim Yeniçerilerden kaldı? En iyi cevabı sabitleyeceğim 👇"
+    },
+    {
+      "shortId": "kanuni",
+      "date": "2026-12-11",
+      "time": "19:00",
+      "pinnedComment": "Muhteşem mi, Kanuni mi? Sen hangisini seçerdin? 👇"
+    },
+    {
+      "shortId": "lale",
+      "date": "2026-12-12",
+      "time": "19:00",
+      "pinnedComment": "Gelecekte bizim çağımıza ne ad verilecek? Bir isim öner 👇"
+    }
+  ],
+  "planNote": "Saatler Türkiye saati (Bakü saatiyle 20:00). İlk haftada saati sabit tut; sonra Studio analizine göre ayarlarız."
+}

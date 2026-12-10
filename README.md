@@ -1,6 +1,6 @@
 # Shorts Office
 
-A 3D "AI office" for a faceless Turkish YouTube Shorts channel about history curiosities ("Why did X happen?"). Eight AI workers sit in a plaza office on the 27th floor. Every day they prepare **original** Shorts packages: trend research, scripts, video prompts, titles and tags, fact checks, edit notes and a publishing plan.
+A 3D "AI office" for a faceless Turkish YouTube Shorts channel about history curiosities ("Why did X happen?"). Eight AI workers and their team leader sit in a plaza office on the 27th floor. Every day they prepare **original** Shorts packages: trend research, scripts, video prompts, titles and tags, fact checks, edit notes and a publishing plan.
 
 **Live site:** https://axmedooo.github.io/shorts-ofisi/
 
@@ -10,6 +10,7 @@ Everything on this site is in English, including the Shorts packages. The channe
 
 | Worker | What they do |
 | --- | --- |
+| Office Leader | Sits at a desk in the middle of the plaza facing the team. Sums up the day (Shorts ready, fact checks), lists what waits for the owner's approval (what to publish and when, warnings to read, skill suggestions) and shows every worker's status. Built from the day's package, so it needs no extra work from the daily task |
 | Trend Hunter | Finds trending history Shorts in the niche (vidIQ, then web search, then evergreen topics as fallbacks) and names the formula behind them |
 | Scriptwriter | Writes a hook and a 35-50 second script (6-8 lines) ending with a comment question |
 | Prompt Master | Writes 5 vertical (9:16) AI video scene prompts and a thumbnail prompt per Short |
